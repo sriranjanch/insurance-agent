@@ -1,0 +1,33 @@
+# Environment variables / secrets
+.env
+.env.*
+
+# Python virtual environment
+venv/
+.venv/
+
+# Python cache files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# ChromaDB local vector database
+chroma_db/
+
+# Redis / local DB files
+dump.rdb
+
+# Logs
+*.log
+logs/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# VS Code settings
+.vscode/
+
+# Large/raw data files
+data/raw/
